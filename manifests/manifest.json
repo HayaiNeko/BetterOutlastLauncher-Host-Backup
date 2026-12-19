@@ -1,0 +1,209 @@
+{
+  "mods": {
+    "ol1-speedrunhelper": {
+      "versions": [
+        {
+          "version": "2.0.2",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL1-Speedrun-Helper/releases/download/2.0.2/SpeedrunHelper.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol1-speedrunhelper/2.0.2/SpeedrunHelper.zip",
+          "sha256": "188e1b7721610a5f1e20739599ed1509a91bb17be4f51dbea58b01bcf5a54ad1",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- the checkpoint sound has been changed and is now played by the engine, so it respects the game’s volume settings and works on Linux"
+        },
+        {
+          "version": "2.0.1",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL1-Speedrun-Helper/releases/download/2.0.1/SpeedrunHelper.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol1-speedrunhelper/2.0.1/SpeedrunHelper.zip",
+          "sha256": "4692be0e8e4303c309c16de5e05d7196cf13afd224c0921f6180a4cf444d2da1",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- fixed velocity display overlapping the fps counter"
+        },
+        {
+          "version": "2.0.0",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL1-Speedrun-Helper/releases/download/2.0.0/SpeedrunHelper.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol1-speedrunhelper/2.0.0/SpeedrunHelper.zip",
+          "sha256": "4c489cee960c5be7998fcd98f7b5f4212edff5f992412562b229b34f6b6b68e0",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- Initial Release"
+        }
+      ]
+    },
+    "ol1-borderless": {
+      "versions": [
+        {
+          "version": "1.0.0",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL1-Borderless-Window-Mod/releases/download/1.0.0/Borderless.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol1-borderless/1.0.0/Borderless.zip",
+          "sha256": "2cb7dbdddda43ae3d8fbcd0b88628aa7688e9bca55235903d9d941bb168a0f81",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- Initial Release"
+        }
+      ]
+    },
+    "ol1-console": {
+      "versions": [
+        {
+          "version": "1.0.0",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL1-Console-Unlocker/releases/download/1.0.0/Console.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol1-console/1.0.0/Console.zip",
+          "sha256": "e7a10556c3f03fafa8212fd254b76d5d21d96ae41e56ae290237349798a29f13",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- Initial Release"
+        }
+      ]
+    },
+    "ol1-lwmod-adu": {
+      "versions": [
+        {
+          "version": "1.0.0",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL1-ADU/releases/download/1.0.0/ADU.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol1-lwmod-adu/1.0.0/ADU.zip",
+          "sha256": "4c12d34d0923e646aa542bf2f9b272ac6594783e3d2cf5bb2f3a35e659c90544",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- Initial Release"
+        }
+      ]
+    },
+    "ol1-censorship": {
+      "versions": [
+        {
+          "version": "1.0.0",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL1-Whistleblower-Censorship/releases/download/1.0.0/Censorship.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol1-censorship/1.0.0/Censorship.zip",
+          "sha256": "aae075cd4e0718def240e0b10e23d01cc9d3edc49ee04f6d31c51b856cb41439",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- Initial Release"
+        }
+      ]
+    },
+    "ol2-speedrunhelper": {
+      "versions": [
+        {
+          "version": "2.0.2",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL2-Speedrun-Helper/releases/download/2.0.2/SpeedrunHelper.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol2-speedrunhelper/2.0.2/SpeedrunHelper.zip",
+          "sha256": "4768c6e49fd32e651cdbeca7371b54f4c48fd1420198cf8efe57ebc5f9990bf5",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- the checkpoint sound has been changed and is now played by the engine, so it respects the game’s volume settings and works on Linux"
+        },
+        {
+          "version": "2.0.0",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL2-Speedrun-Helper/releases/download/2.0.0/SpeedrunHelper.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol2-speedrunhelper/2.0.0/SpeedrunHelper.zip",
+          "sha256": "6eb856f5d10855d6a9f8d73d18b31a88a5101efcdb3185a11c434ff94522b29a",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- Initial Release"
+        }
+      ]
+    },
+    "ol2-console": {
+      "versions": [
+        {
+          "version": "1.0.0",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL2-Console-Unlocker/releases/download/1.0.0/Console.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol2-console/1.0.0/Console.zip",
+          "sha256": "93c1dd561580d1d40fd88bf7cfe9027e61f0659f5c45770d4a5d0451a7b609b8",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- Initial Release"
+        }
+      ]
+    },
+    "ol2-lwmod-nocpk": {
+      "versions": [
+        {
+          "version": "1.0.0",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL2-No-CPK/releases/download/1.0.0/NoCPK.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol2-lwmod-nocpk/1.0.0/NoCPK.zip",
+          "sha256": "022ff6b73f409201f30f2b9fd43c0d28b30f27e2ee88780c5762e52308f2868a",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- Initial Release"
+        }
+      ]
+    },
+    "ol2-lwmod-cutsceneskip": {
+      "versions": [
+        {
+          "version": "1.1.1",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL2-Cutscene-Skip/releases/download/1.1.1/CutsceneSkip.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol2-lwmod-cutsceneskip/1.1.1/CutsceneSkip.zip",
+          "sha256": "66a01b16f987d8c4f3561bc0ce952ba84f5482ae2a266f40ea6b0ea05f1acf2c",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- Fixed elevator cutscene skip not working"
+        },
+        {
+          "version": "1.1.0",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/OL2-Cutscene-Skip/releases/download/1.1.0/CutsceneSkip.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/ol2-lwmod-cutsceneskip/1.1.0/CutsceneSkip.zip",
+          "sha256": "8c13d01d4d80339e4720318a93378533028a9b9282c82f2ee142c903104ba6f3",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- Initial Release"
+        }
+      ]
+    },
+    "modloader": {
+      "versions": [
+        {
+          "version": "1.1.0",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/BOL-Mod-Loader/releases/download/1.1.0/ModLoader.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/modloader/1.1.0/ModLoader.zip",
+          "sha256": "3e65c982dddceb2c4c487093524f9d3a68070a14cac17d45de2015a3cc97a657",
+          "min_launcher_version": "0.3.0",
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- Will show the loaded mods on the main menu"
+        },
+        {
+          "version": "1.0.0",
+          "download_url": "https://kittygit.lanylow.xyz/HayaiNeko/BOL-Mod-Loader/releases/download/1.0.0/ModLoader.zip",
+          "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/mods/modloader/1.0.0/ModLoader.zip",
+          "sha256": "6bdc69598a7ba00e8f08bd1e33ae90169e032950a73b8738c756f6b035cdbb54",
+          "min_launcher_version": null,
+          "max_launcher_version": null,
+          "min_mod_loader_version": null,
+          "max_mod_loader_version": null,
+          "changelog": "- Initial Release"
+        }
+      ]
+    }
+  }
+}

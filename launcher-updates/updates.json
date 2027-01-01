@@ -1,28 +1,33 @@
 {
   "versions": [
     {
+      "version": "2.0.1",
+      "pub_date": "2027-01-01T14:16:26Z",
+      "changelog": "- Fixed an issue where some people's launcher couldn't download mods or updates\r\n- Added an error message if the launcher doesn't have access to a download"
+    },
+    {
       "version": "2.0.0",
       "pub_date": "2026-10-25T11:37:24Z",
       "changelog": "- Initial Release"
     }
   ],
-  "version": "2.0.0",
-  "pub_date": "2026-10-25T11:37:24Z",
+  "version": "2.0.1",
+  "pub_date": "2027-01-01T14:16:26Z",
   "platforms": {
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTW5YZkpLVGRHQ1JaZjVWeFgrTktML0huVlcxQnhSd0k2QjhwOE5mNDdoYmZqWmQ2QnBtRmFKN1hZZjlGclljeHpRU3dadytEMS9obWlCamJ1eHdjZ3ljcGdZcUtxMGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyOTI3OTA2CWZpbGU6QmV0dGVyIE91dGxhc3QgTGF1bmNoZXJfMi4wLjBfYW1kNjQuQXBwSW1hZ2UKbDFTNjJVUTBqMkFURFJHSVJZbnE4VlE4UW9zTGdLZG92WlZRRWgvY3FjTHpXc3U3eHR2Z0tOSEpYaVNUTERGTEdjWDFhOVVWQzhUM1QxSjFEU05pREE9PQo=",
-      "url": "https://kittygit.lanylow.xyz/HayaiNeko/BetterOutlastLauncher/releases/download/2.0.0/Better%20Outlast%20Launcher_2.0.0_amd64.AppImage",
-      "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/launcher-updates/2.0.0/Better%20Outlast%20Launcher_2.0.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTW5YZkpLVGRHQ1d0U0VPRHNSbGt4Tkh0a1BhUnRKb3c5bzVLU1IvaUtDMXNiQXZlSGVsSVhtUjR1a2dNZUJFZm9yNURTdW1RZFdxR3pvU3VETG81UXhFYlNweERpcmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODEyNjk0CWZpbGU6QmV0dGVyIE91dGxhc3QgTGF1bmNoZXJfMi4wLjFfYW1kNjQuQXBwSW1hZ2UKcWV6ZFZJQk1qUERwTWdsb1NLNHEyay96eERrSkl4RndOUWRYSHRaNnRYQVZZMnVxSnVSZE5xU3ZtMUs5Nm9IQmpBUzYzR0dnODRkYUpBOWRuM0FlQkE9PQo=",
+      "url": "https://kittygit.lanylow.xyz/HayaiNeko/BetterOutlastLauncher/releases/download/2.0.1/Better%20Outlast%20Launcher_2.0.1_amd64.AppImage",
+      "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/launcher-updates/2.0.1/Better%20Outlast%20Launcher_2.0.1_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTW5YZkpLVGRHQ2NudFFkanN1ZzduRUorTnF2ZkpOL29FalJRN3J0TnpINytnd3l5TzFXRTV5Nm5leTZMdjMvc0x4Q3ppOGliQ1E5VURLTEl6RjZ3eGpkSEZrYStQSGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyOTI3OTAyCWZpbGU6QmV0dGVyIE91dGxhc3QgTGF1bmNoZXJfMi4wLjBfYW1kNjQuZGViCkRPNkx3SlRJMjhPazRuN3lMNCsyYllnaFQ3MVdJU05wZEY0ZmJVQnJsc1I2U0ttVlNQcHR3S0xLYUZvS3VmMWt1Z0xwUVFmdE9wSThHUDRIQVFpZURBPT0K",
-      "url": "https://kittygit.lanylow.xyz/HayaiNeko/BetterOutlastLauncher/releases/download/2.0.0/Better%20Outlast%20Launcher_2.0.0_amd64.deb",
-      "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/launcher-updates/2.0.0/Better%20Outlast%20Launcher_2.0.0_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTW5YZkpLVGRHQ2FQOHlzN3hleWROOFRHSHFBTlVrb2RER3BkaDkxNHoydDRQNk1relh0b0loSmhQYXd2QXg5SkdSa1YxMm9sYUk2WUx6NDJGeUN0TGovYk9UV2dUckF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODEyNjkwCWZpbGU6QmV0dGVyIE91dGxhc3QgTGF1bmNoZXJfMi4wLjFfYW1kNjQuZGViClV0MEpDUzh6THRUdUVlUmo5UmVYU3owdllaR3kvNk1YRVUyaDZXcG1LeG43elRCNTRvbStPNWhtZ2VlNG4rSW9BWXZMMjYrQVFkeFEvVmUvRllJT0NnPT0K",
+      "url": "https://kittygit.lanylow.xyz/HayaiNeko/BetterOutlastLauncher/releases/download/2.0.1/Better%20Outlast%20Launcher_2.0.1_amd64.deb",
+      "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/launcher-updates/2.0.1/Better%20Outlast%20Launcher_2.0.1_amd64.deb"
     },
-    "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTW5YZkpLVGRHQ2FnVGZLbW1YeG9JNkRpcWxSaG1aTzBqRU1CWjFFQnZXMkQ3RkNoZTBnM2prOXNZbDBKRGZ0VkIzTnhVN3dURFVWd2RoNklMY01aZjI1T1JpV3hET0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyOTI4NDE4CWZpbGU6QmV0dGVyIE91dGxhc3QgTGF1bmNoZXJfMi4wLjBfeDY0LXNldHVwLmV4ZQp2L1NIVnFKdEtXRUNRQzlqdmxVRHF0WExxRmpWbG1MbWFMb0M3RlNKKytHRFNsUjJiSGRtQ3l1TWk4TE9BL2prbFZIYURlRGNNL1lYZkNkL0NjSk9DZz09Cg==",
-      "url": "https://kittygit.lanylow.xyz/HayaiNeko/BetterOutlastLauncher/releases/download/2.0.0/Better%20Outlast%20Launcher_2.0.0_x64-setup.exe",
-      "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/launcher-updates/2.0.0/Better%20Outlast%20Launcher_2.0.0_x64-setup.exe"
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTW5YZkpLVGRHQ1kzNm4zQlZvZkcwTmx0cVhxQUM4VHJhQ2JwMWczcG9ydEErS0FTVjNTOFNEOFJJSk8xWEFvMHU3VFQ4RVRkTU1RZytlb3V1RWdqSkJPa3RQeFovckFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjcxNzQ2CWZpbGU6QmV0dGVyIE91dGxhc3QgTGF1bmNoZXJfMi4wLjFfeDY0X2VuLVVTLm1zaQpaMS8rejltZTF4TzBCWUQwZE51eUxoWE1SeFh5bXBIak5JejhWb2V0WVF5TG1UY0hKMy9DcXZaOWsyQ2lwSWJWYVNnT3QrRWdIMVJ0d2pFVWhmeGZCZz09Cg==",
+      "url": "https://kittygit.lanylow.xyz/HayaiNeko/BetterOutlastLauncher/releases/download/2.0.1/Better%20Outlast%20Launcher_2.0.1_x64_en-US.msi",
+      "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/launcher-updates/2.0.1/Better%20Outlast%20Launcher_2.0.1_x64_en-US.msi"
     }
   }
 }

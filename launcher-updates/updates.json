@@ -28,6 +28,11 @@
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTW5YZkpLVGRHQ1kzNm4zQlZvZkcwTmx0cVhxQUM4VHJhQ2JwMWczcG9ydEErS0FTVjNTOFNEOFJJSk8xWEFvMHU3VFQ4RVRkTU1RZytlb3V1RWdqSkJPa3RQeFovckFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjcxNzQ2CWZpbGU6QmV0dGVyIE91dGxhc3QgTGF1bmNoZXJfMi4wLjFfeDY0X2VuLVVTLm1zaQpaMS8rejltZTF4TzBCWUQwZE51eUxoWE1SeFh5bXBIak5JejhWb2V0WVF5TG1UY0hKMy9DcXZaOWsyQ2lwSWJWYVNnT3QrRWdIMVJ0d2pFVWhmeGZCZz09Cg==",
       "url": "https://kittygit.lanylow.xyz/HayaiNeko/BetterOutlastLauncher/releases/download/2.0.1/Better%20Outlast%20Launcher_2.0.1_x64_en-US.msi",
       "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/launcher-updates/2.0.1/Better%20Outlast%20Launcher_2.0.1_x64_en-US.msi"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTW5YZkpLVGRHQ2FmY0NQK1ROYzBhc2tyNUtubStpYWdPMGVDZ2tlMy9LbFUzY2FRbi9HM05ZNXNQVFhaWW9GL1JTQS9ObTB4eWpaWFZBTXBTb3JhS3FHMW42bDZERHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjcxNzQ2CWZpbGU6QmV0dGVyIE91dGxhc3QgTGF1bmNoZXJfMi4wLjFfeDY0LXNldHVwLmV4ZQpsK2pySGVzY1ExTFpkMzlEZ0U1K3NDSDYxQ1p6ZGFQa2VtZGFxRDJjajdBQURxa2RReFhxb2lvZHYraFZnODExekRzbTNnL0VIYnovMWpvcHRCMUxEZz09Cg==",
+      "url": "https://kittygit.lanylow.xyz/HayaiNeko/BetterOutlastLauncher/releases/download/2.0.1/Better%20Outlast%20Launcher_2.0.1_x64-setup.exe",
+      "backup_url": "https://raw.githubusercontent.com/HayaiNeko/BetterOutlastLauncher-Host-Backup/main/launcher-updates/2.0.1/Better%20Outlast%20Launcher_2.0.1_x64-setup.exe"
     }
   }
 }
